@@ -130,6 +130,11 @@ OKANC 是一家创立于 2023 年的新晋机场服务商，由专业的海外�
 - IPLC专线翻墙机场
 
 Totoro Cloud 龙猫云是一家低调的专线机场，海外团队运营，Shadowsocks 协议节点，IPLC 多入口负载专线网络，颇具实力。Totoro Cloud 机场支持 Netflix、Disney+、Youtube Premium 和 ChatGPT 解锁，目前优惠力度较大，可使用优惠码获取最低 5 折优惠，名额有限。针对第一次扬帆出海的新手用户，Totoro Cloud 机场还提供远程一对一的指导，小白新手也不用有任何担心。
+
+**推荐注册（新用户专享）：**
+
+- [注册龙猫云](https://inv06.lmaff01.cc/#/register)
+
 线路特点：IPLC 专线；深圳电信、广州电信入口  
 **套餐价格：**
 - VIP1：￥15/月，100G流量/月。
